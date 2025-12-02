@@ -1,0 +1,6 @@
+list(
+  APPEND
+  PROJECT_SOURCES
+  ${CMAKE_CURRENT_LIST_DIR}/screens/mirabox_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/MiraBox_UI_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/MiraBox_UI.c)
